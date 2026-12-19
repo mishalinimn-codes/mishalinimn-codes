@@ -11,12 +11,10 @@ Welcome to my GitHub profile! I'm passionate about learning new technologies and
 - 🤝 Interested in hackathons, workshops and collaboration.
 
 ### 🛠️ Languages and Tools
-- HTML
-- CSS
-- JavaScript
-- React
-- Flutter
-- Git & GitHub
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flutter,git,github,vscode" />
+</p> 
 
 ### 📌 My Projects
 - StudyVerse – Study Planner Dashboard
