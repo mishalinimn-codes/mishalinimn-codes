@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Mishalini!
 
-<!--
-**mishalinimn-codes/mishalinimn-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about learning new technologies and building useful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning React, JavaScript and Full Stack Development.
+- 💡 Interested in AI, Flutter and Web Development.
+- 🎯 Working towards becoming a Software Developer.
+- 🤝 Interested in hackathons, workshops and collaboration.
+
+### 🛠️ Languages and Tools
+- HTML
+- CSS
+- JavaScript
+- React
+- Flutter
+- Git & GitHub
+
+### 📌 My Projects
+- StudyVerse – Study Planner Dashboard
+- Personal Portfolio – Coming Soon
+
+### 📫 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/mishalinimn-codes)
+
+---
+⭐ Thanks for visiting my profile!
